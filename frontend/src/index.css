@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    background-color: #0B1020;
+    color: #F8FAFC;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: "Space Grotesk", "Inter", sans-serif;
+  }
+}
+
+.glass-panel {
+  background: rgba(21, 28, 48, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(232, 62, 140, 0.22);
+  box-shadow: 0 20px 50px rgba(7, 11, 22, 0.65), 0 0 40px rgba(232, 62, 140, 0.06);
+}
+
+.glass-card {
+  background: rgba(21, 28, 48, 0.65);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.glass-card:hover {
+  border-color: rgba(232, 62, 140, 0.35);
+  box-shadow: 0 12px 36px rgba(7, 11, 22, 0.55), 0 0 24px rgba(232, 62, 140, 0.1);
+}
+
+@keyframes scanLine {
+  0% {
+    transform: translateY(0%);
+    opacity: 0.2;
+  }
+
+  50% {
+    transform: translateY(100%);
+    opacity: 0.9;
+  }
+
+  100% {
+    transform: translateY(0%);
+    opacity: 0.2;
+  }
+}
+
+.animate-scan {
+  animation: scanLine 3.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .animate-scan,
+  .animate-pulse,
+  .animate-ping {
+    animation: none !important;
+  }
+}
+
+/* Sleek dark-navy street map styling for OpenStreetMap tiles (zero API-key watermarks) */
+.metromind-dark-map .leaflet-tile-pane {
+  filter: invert(93%) hue-rotate(195deg) brightness(0.92) contrast(0.92) saturate(0.85);
+}
+
+.metromind-dark-map .leaflet-control-attribution {
+  background: rgba(11, 16, 32, 0.78) !important;
+  color: #9CA3B8 !important;
+  font-size: 10px !important;
+}
+
+.metromind-dark-map .leaflet-control-attribution a {
+  color: #FF65B4 !important;
+}
+
+/* Sathi AI Cosmic Calling Waveform */
+@keyframes sathiWave {
+  0%, 100% {
+    transform: scaleY(0.35);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scaleY(1.15);
+    opacity: 1;
+  }
+}
+
+.sathi-wave-bar {
+  width: 6px;
+  height: 44px;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, #38BDF8 0%, #A855F7 55%, #E83E8C 100%);
+  transform: scaleY(0.35);
+  opacity: 0.45;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.sathi-wave-bar.active {
+  animation: sathiWave 0.95s ease-in-out infinite;
+  box-shadow: 0 0 12px rgba(168, 85, 247, 0.65);
+}
+
+.sathi-wave-bar:nth-child(2) {
+  animation-delay: 0.14s;
+}
+.sathi-wave-bar:nth-child(3) {
+  animation-delay: 0.28s;
+}
+.sathi-wave-bar:nth-child(4) {
+  animation-delay: 0.42s;
+}

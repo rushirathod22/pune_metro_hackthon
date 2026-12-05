@@ -1,0 +1,91 @@
+{
+  "imported_at": "2026-12-04T18:40:21.384623+00:00",
+  "source_id": "src_pmpml_gtfs_community",
+  "publisher": "BLRTransit",
+  "publisher_url": "https://blrtransit.com",
+  "source_type": "COMMUNITY_DATA",
+  "agency_name": "Pune Mahanagar Parivahan Mahamandal Limited",
+  "feed_start_date": "20261114",
+  "feed_end_date": "20270513",
+  "counts": {
+    "routes": 346,
+    "stops": 7011,
+    "trips": 9738,
+    "stop_times": 403618,
+    "shapes": 281078,
+    "calendars": 1
+  },
+  "validation": {
+    "status": "VALIDATED",
+    "errors_count": 0,
+    "warnings": [
+      "635 stop(s) fall outside strict Pune Metro bounding box."
+    ]
+  },
+  "pune_corridor_coverage": {
+    "Wagholi": {
+      "matching_stops_count": 24,
+      "sample_stops": [
+        "Kesnand Phata Wagholi",
+        "Wagholi Kesnand Phata",
+        "Jain Vasahati Grih Wagholi",
+        "Bgs College Wagholi",
+        "Kesnand Phata Wagholi"
+      ]
+    },
+    "Ramwadi": {
+      "matching_stops_count": 11,
+      "sample_stops": [
+        "Gangaramwadi Circul",
+        "Gangaramwadi Circul",
+        "Gangaramwadi Circul",
+        "Gangaramwadi",
+        "Gangaramwadi"
+      ]
+    },
+    "Vanaz": {
+      "matching_stops_count": 0,
+      "sample_stops": []
+    },
+    "Katraj": {
+      "matching_stops_count": 19,
+      "sample_stops": [
+        "Khadi Machine Katraj Kondhwa Road",
+        "Katraj",
+        "Katraj Sarpodyan",
+        "Katraj Sarpodyan",
+        "Katraj"
+      ]
+    },
+    "Hinjawadi": {
+      "matching_stops_count": 21,
+      "sample_stops": [
+        "Hinjawadi Jakat Naka",
+        "D Mart Hinjawadi",
+        "Shivaji Chowk Hinjawadi",
+        "Bank Of Maharashtra Hinjawadi",
+        "Hinjawadi Maan Phase 3"
+      ]
+    },
+    "Viman Nagar": {
+      "matching_stops_count": 7,
+      "sample_stops": [
+        "Viman Nagar Corner",
+        "Viman Nagar Corner",
+        "Datta Mandir Viman Nagar",
+        "Mhada Colony Viman Nagar",
+        "Symbiosis College Vimannagar"
+      ]
+    },
+    "Swargate": {
+      "matching_stops_count": 9,
+      "sample_stops": [
+        "Swargate Corner",
+        "Swargate",
+        "Swargate",
+        "Swargate Police Line",
+        "Swargate Depot"
+      ]
+    }
+  }
+}

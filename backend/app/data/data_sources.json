@@ -1,0 +1,58 @@
+[
+  {
+    "source_id": "src_mahametro_official",
+    "source_name": "MAHA Metro Pune Metro Rail Network",
+    "source_url": "https://www.punemetrorail.org/",
+    "publisher": "Maharashtra Metro Rail Corporation Limited (MAHA-METRO)",
+    "source_type": "OFFICIAL_SOURCE",
+    "license": "Public Transit Information",
+    "fetched_at": "2026-12-05T00:00:00+05:30",
+    "published_at": "2026-11-01",
+    "dataset_version": "2026.11",
+    "coverage_description": "Line 1 (Purple: PCMC - Swargate) and Line 2 (Aqua: Vanaz - Ramwadi) operational stations.",
+    "validation_status": "VALIDATED",
+    "freshness_status": "CURRENT"
+  },
+  {
+    "source_id": "src_pmrda_line3_2026",
+    "source_name": "Voice of PMRDA E-Newsletter (November 2026, Issue Eight) — Pune Metro Line 3",
+    "source_url": "https://www.pmrda.gov.in/wp-content/uploads/2026/11/Voice-of-PMRDA-E-Newsletter-November-2026-Issue-Eight.pdf",
+    "publisher": "Pune Metropolitan Region Development Authority (PMRDA) / Pune IT City Metro Rail Limited",
+    "source_type": "OFFICIAL_SOURCE",
+    "license": "Public Transit Information",
+    "fetched_at": "2026-12-05T00:00:00+05:30",
+    "published_at": "2026-11-04",
+    "dataset_version": "2026.11.04",
+    "coverage_description": "Pune Metro Line 3 (Pink Line: Maan - District Court) passenger service commenced 4 November 2026 with 17 of 23 stations operational.",
+    "validation_status": "VALIDATED",
+    "freshness_status": "CURRENT"
+  },
+  {
+    "source_id": "src_pmpml_gtfs",
+    "source_name": "PMPML Bus GTFS Feed (Community Compat)",
+    "source_url": "https://raw.githubusercontent.com/croyla/pmpml-gtfs/refs/heads/main/pmpml_gtfs_compat.zip",
+    "publisher": "BLRTransit (Community-maintained GTFS for PMPML; MobilityDatabase mdb-3137)",
+    "source_type": "COMMUNITY_DATA",
+    "license": "Community / Open Transit Data",
+    "fetched_at": "2026-12-05T00:05:00+05:30",
+    "published_at": "2026-11-14",
+    "dataset_version": "20261114-20270513",
+    "coverage_description": "Community-maintained PMPML GTFS feed imported into SQLite (346 routes, 7,011 stops, 9,738 trips, 403,618 stop_times, 281,078 shape points). Valid for 20261114–20270513.",
+    "validation_status": "VALIDATED",
+    "freshness_status": "CURRENT"
+  },
+  {
+    "source_id": "src_osm_walking",
+    "source_name": "Geographic Coordinate & Walking Distance Estimator",
+    "source_url": "https://www.openstreetmap.org/",
+    "publisher": "OpenStreetMap Contributors",
+    "source_type": "ESTIMATED",
+    "license": "ODbL",
+    "fetched_at": "2026-12-05T00:00:00+05:30",
+    "published_at": "2026-12-05",
+    "dataset_version": "2026.12",
+    "coverage_description": "Station and landmark coordinates for pedestrian access estimation (~1.3x detour factor at 4.5 km/h).",
+    "validation_status": "VALIDATED",
+    "freshness_status": "CURRENT"
+  }
+]

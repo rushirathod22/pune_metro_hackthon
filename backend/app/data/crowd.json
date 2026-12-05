@@ -1,0 +1,172 @@
+[
+  {
+    "station_id": "pune_civil_court",
+    "station_name": "Civil Court Interchange",
+    "time_slot": "09:00",
+    "day_type": "weekday",
+    "score": 82,
+    "category": "High",
+    "explanation": "Simulated morning office-hour peak at the Purple-Aqua line interchange.",
+    "source": "simulated"
+  },
+  {
+    "station_id": "pune_civil_court",
+    "station_name": "Civil Court Interchange",
+    "time_slot": "13:00",
+    "day_type": "weekday",
+    "score": 42,
+    "category": "Moderate",
+    "explanation": "Simulated midday off-peak interchange traffic.",
+    "source": "simulated"
+  },
+  {
+    "station_id": "pune_civil_court",
+    "station_name": "Civil Court Interchange",
+    "time_slot": "18:00",
+    "day_type": "weekday",
+    "score": 88,
+    "category": "High",
+    "explanation": "Simulated evening rush hour with heavy interchange transfers.",
+    "source": "simulated"
+  },
+  {
+    "station_id": "pune_civil_court",
+    "station_name": "Civil Court Interchange",
+    "time_slot": "21:00",
+    "day_type": "weekday",
+    "score": 26,
+    "category": "Low",
+    "explanation": "Simulated late-evening light commuter flow.",
+    "source": "simulated"
+  },
+  {
+    "station_id": "pune_swargate",
+    "station_name": "Swargate",
+    "time_slot": "09:00",
+    "day_type": "weekday",
+    "score": 76,
+    "category": "High",
+    "explanation": "Simulated morning bus-to-metro feeder rush from Katraj corridor.",
+    "source": "simulated"
+  },
+  {
+    "station_id": "pune_swargate",
+    "station_name": "Swargate",
+    "time_slot": "13:00",
+    "day_type": "weekday",
+    "score": 48,
+    "category": "Moderate",
+    "explanation": "Simulated steady afternoon hub activity.",
+    "source": "simulated"
+  },
+  {
+    "station_id": "pune_swargate",
+    "station_name": "Swargate",
+    "time_slot": "18:00",
+    "day_type": "weekday",
+    "score": 79,
+    "category": "High",
+    "explanation": "Simulated evening return commute peak.",
+    "source": "simulated"
+  },
+  {
+    "station_id": "pune_swargate",
+    "station_name": "Swargate",
+    "time_slot": "21:00",
+    "day_type": "weekday",
+    "score": 29,
+    "category": "Low",
+    "explanation": "Simulated quiet late-evening platform occupancy.",
+    "source": "simulated"
+  },
+  {
+    "station_id": "pune_shivajinagar",
+    "station_name": "Shivajinagar",
+    "time_slot": "09:00",
+    "day_type": "weekday",
+    "score": 71,
+    "category": "High",
+    "explanation": "Simulated student and office commuter peak near rail/bus hub.",
+    "source": "simulated"
+  },
+  {
+    "station_id": "pune_shivajinagar",
+    "station_name": "Shivajinagar",
+    "time_slot": "13:00",
+    "day_type": "weekday",
+    "score": 39,
+    "category": "Moderate",
+    "explanation": "Simulated moderate midday movement.",
+    "source": "simulated"
+  },
+  {
+    "station_id": "pune_shivajinagar",
+    "station_name": "Shivajinagar",
+    "time_slot": "18:00",
+    "day_type": "weekday",
+    "score": 74,
+    "category": "High",
+    "explanation": "Simulated evening bus-metro transfer rush.",
+    "source": "simulated"
+  },
+  {
+    "station_id": "pune_shivajinagar",
+    "station_name": "Shivajinagar",
+    "time_slot": "21:00",
+    "day_type": "weekday",
+    "score": 24,
+    "category": "Low",
+    "explanation": "Simulated low late-evening crowd.",
+    "source": "simulated"
+  },
+  {
+    "station_id": "pune_vanaz",
+    "station_name": "Vanaz",
+    "time_slot": "09:00",
+    "day_type": "weekday",
+    "score": 55,
+    "category": "Moderate",
+    "explanation": "Simulated moderate morning boarding on Aqua Line.",
+    "source": "simulated"
+  },
+  {
+    "station_id": "pune_vanaz",
+    "station_name": "Vanaz",
+    "time_slot": "18:00",
+    "day_type": "weekday",
+    "score": 58,
+    "category": "Moderate",
+    "explanation": "Simulated moderate evening arrival volume.",
+    "source": "simulated"
+  },
+  {
+    "station_id": "pune_pcmc",
+    "station_name": "PCMC",
+    "time_slot": "09:00",
+    "day_type": "weekday",
+    "score": 68,
+    "category": "High",
+    "explanation": "Simulated morning IT/industrial corridor boarding.",
+    "source": "simulated"
+  },
+  {
+    "station_id": "pune_pcmc",
+    "station_name": "PCMC",
+    "time_slot": "18:00",
+    "day_type": "weekday",
+    "score": 62,
+    "category": "Moderate",
+    "explanation": "Simulated moderate evening crowd.",
+    "source": "simulated"
+  },
+  {
+    "station_id": "demo_station_001",
+    "station_name": "Demo Station",
+    "time_slot": "18:00",
+    "day_type": "weekday",
+    "score": 58,
+    "category": "Moderate",
+    "explanation": "Simulated demo crowd estimate for 18:00 weekday slot.",
+    "source": "simulated"
+  }
+]

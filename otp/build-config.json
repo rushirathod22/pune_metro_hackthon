@@ -1,0 +1,27 @@
+{
+  "areaVisibility": true,
+  "platformEntriesLinking": true,
+  "staticBikeParkAndRide": false,
+  "staticParkAndRide": false,
+  "boardingLocationTags": ["ref"],
+  "osm": [
+    {
+      "source": "pune-latest.osm.pbf",
+      "osmTagMapping": "default",
+      "timeZone": "Asia/Kolkata"
+    }
+  ],
+  "transitFeeds": [
+    {
+      "type": "gtfs",
+      "feedId": "pmpml_community",
+      "source": "../backend/app/data/gtfs/pmpml_gtfs_compat.zip"
+    },
+    {
+      "type": "gtfs",
+      "feedId": "pune_metro_official",
+      "source": "pune-metro-gtfs.zip"
+    }
+  ],
+  "dataImportReport": true
+}

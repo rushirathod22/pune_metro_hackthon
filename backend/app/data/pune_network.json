@@ -1,0 +1,25 @@
+{
+  "metro_lines": {
+    "purple_line": [
+      "PCMC", "Sant Tukaram Nagar", "Bhosari", "Kasarwadi", "Phugewadi",
+      "Dapodi", "Bopodi", "Khadki", "Range Hill", "Shivajinagar",
+      "Civil Court Interchange", "Kasba Peth", "Mandai", "Swargate"
+    ],
+    "aqua_line": [
+      "Vanaz", "Anand Nagar", "Ideal Colony", "Nal Stop", "Garware College",
+      "Deccan Gymkhana", "Sambhaji Udyan", "PMC", "Civil Court Interchange",
+      "Mangalwar Peth", "Pune Railway Station", "Ruby Hall Clinic",
+      "Bund Garden", "Yerawada", "Kalyani Nagar", "Ramwadi"
+    ]
+  },
+  "feeder_corridors": [
+    "Katraj <-> Swargate (Purple Line southern terminus) via PMPML feeders",
+    "Ramwadi (Aqua Line eastern terminus) <-> Viman Nagar / Kharadi / Wagholi via Nagar Road PMPML buses (e.g., 158, 163, 207)",
+    "Shivajinagar / Civil Court <-> Baner / Balewadi / Wakad / Hinjawadi via PMPML / shared cab corridor",
+    "Swargate / Pune Railway Station <-> Hadapsar / Magarpatta via Solapur Road PMPML corridor"
+  ],
+  "rules": [
+    "Always ride Pune Metro to the station closest to the destination before switching to PMPML bus or last-mile auto/cab.",
+    "Example: Vanaz to Wagholi MUST take Aqua Line from Vanaz all the way to Ramwadi (NOT exit early at Pune Station), then PMPML bus from Ramwadi to Wagholi."
+  ]
+}

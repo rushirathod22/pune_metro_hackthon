@@ -1,0 +1,32 @@
+[
+  {
+    "scenario_id": "scenario_001",
+    "type": "interchange_unavailable",
+    "title": "Civil Court Interchange Unavailable",
+    "station": "Civil Court Interchange",
+    "description": "Simulated interchange disruption at Civil Court between Purple Line and Aqua Line.",
+    "affected_connection": "Purple Line <-> Aqua Line transfer at Civil Court",
+    "recommended_fallback_hint": "Use PMPML bus corridor via Swargate / Shivajinagar or direct bus toward Hinjawadi / Baner.",
+    "status": "simulated"
+  },
+  {
+    "scenario_id": "scenario_002",
+    "type": "feeder_bus_delay",
+    "title": "Katraj–Swargate Feeder Bus Delay",
+    "station": "Swargate",
+    "description": "Simulated 20-minute delay on PMPML feeder buses arriving at Swargate.",
+    "affected_connection": "Katraj -> Swargate PMPML feeder",
+    "recommended_fallback_hint": "Consider shared auto to Swargate Metro or direct PMPML route bypassing congested junction.",
+    "status": "simulated"
+  },
+  {
+    "scenario_id": "scenario_003",
+    "type": "station_crowding_alert",
+    "title": "Shivajinagar Heavy Crowd Surge",
+    "station": "Shivajinagar",
+    "description": "Simulated high platform congestion at Shivajinagar during peak commute.",
+    "affected_connection": "Shivajinagar Metro boarding & last-mile auto stand",
+    "recommended_fallback_hint": "Board at adjacent station or shift departure by 20 minutes; consider shared last-mile ride.",
+    "status": "simulated"
+  }
+]

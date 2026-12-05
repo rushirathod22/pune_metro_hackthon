@@ -1,0 +1,27 @@
+{
+  "routingDefaults": {
+    "walkSpeed": 1.25,
+    "walkReluctance": 2.0,
+    "transferPenalty": 120,
+    "minTransferTime": 180,
+    "maxDirectStreetDuration": "45m",
+    "wheelchairAccessibility": {
+      "enabled": true,
+      "trips": {
+        "onlyConsiderAccessible": false,
+        "unknownCost": 300
+      },
+      "stops": {
+        "onlyConsiderAccessible": false,
+        "unknownCost": 300
+      }
+    }
+  },
+  "transit": {
+    "maxNumberOfTransfers": 3,
+    "dynamicSearchWindow": {
+      "minWindow": "45m",
+      "maxWindow": "3h"
+    }
+  }
+}

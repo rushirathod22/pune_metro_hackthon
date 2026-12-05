@@ -1,0 +1,12 @@
+services:
+  otp:
+    image: docker.io/opentripplanner/opentripplanner:2.5.0
+    container_name: metromind-otp
+    ports:
+      - "8080:8080"
+    environment:
+      JAVA_TOOL_OPTIONS: "-Xmx4G"
+    volumes:
+      - ./:/var/opentripplanner
+      - ../backend/app/data/gtfs/pmpml_gtfs_compat.zip:/var/opentripplanner/pmpml_gtfs_compat.zip:ro
+    command: --build --save --serve
